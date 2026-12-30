@@ -18,7 +18,6 @@
 Backend developer, Indonesia, with 3+ years of professional experience building scalable systems in **Golang**.
 
 - 💼 Software Developer at **Universe Solusi Digital** since December 2022
-- 🔧 Designed and single-handedly built an internal low-code ESB middleware used across multiple client projects
 - 🎓 Studying Informatics Engineering at **Pamulang University** (expected 2027)
 - ⚡ Fun fact: I love games and cats! 🐱🎮
 
