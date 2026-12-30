@@ -10,14 +10,15 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aminrais-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=amin-rais-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 ## 👨‍💻 About Me
 
-Backend developer, Indonesia, with 3+ years of professional experience building scalable systems in **Golang**.
+Backend developer from Bogor, Indonesia, with 3+ years of professional experience building scalable systems in **Golang**.
 
 - 💼 Software Developer at **Universe Solusi Digital** since December 2022
+- 🔧 Designed and single-handedly built an internal low-code ESB middleware used across multiple client projects
 - 🎓 Studying Informatics Engineering at **Pamulang University** (expected 2027)
 - ⚡ Fun fact: I love games and cats! 🐱🎮
 
@@ -69,8 +70,10 @@ Built the backend services: an external member API, a URL shortener and user man
 
 ## 📊 GitHub Analytics
 
+<p align="center"><sub>Activity from my <a href="https://github.com/Aminrais-dev">Aminrais-dev</a> account</sub></p>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aminrais-dev&show_icons=true&theme=radical&locale=en" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aminrais-dev&theme=radical" alt="GitHub stats" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Aminrais-dev&theme=radical" alt="GitHub streak" />
